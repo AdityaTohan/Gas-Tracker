@@ -1146,5 +1146,12 @@
     "regular": 1.399,
     "premium": 1.649,
     "checked_at": "2026-12-23T15:37:11.431800+00:00"
+  },
+  {
+    "warehouse": "Windsor",
+    "warehouse_id": 534,
+    "regular": 1.369,
+    "premium": 1.629,
+    "checked_at": "2026-12-23T20:58:13.675522+00:00"
   }
 ]
